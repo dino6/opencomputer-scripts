@@ -4,7 +4,7 @@ local term = require("term")
 term.clear()
 
 local function rgb(r,g,b)
-	return r<<16 | g<8 | b
+	return r<<16 | g<<8 | b
 end
 
 w,h = gpu.getResolution()
